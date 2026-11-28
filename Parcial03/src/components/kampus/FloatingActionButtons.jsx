@@ -9,13 +9,14 @@ export function FloatingActionButtons({ onLocate, onNewReport, locating = false 
         aria-label="Ubicarme"
         onClick={onLocate}
         disabled={locating}
-        className="absolute bottom-28 right-5 z-20 flex size-14 items-center justify-center rounded-full bg-glass text-primary shadow-soft backdrop-blur-md transition active:scale-95 disabled:opacity-60"
+        className="absolute bottom-28 right-5 z-20 flex items-center gap-2 whitespace-nowrap rounded-full bg-glass px-5 py-3.5 text-sm font-bold text-primary shadow-soft backdrop-blur-md transition active:scale-95 disabled:opacity-60"
       >
         {locating ? (
           <span className="size-5 animate-spin rounded-full border-2 border-primary border-t-transparent" />
         ) : (
-          <LocateFixed className="size-6" />
+          <LocateFixed className="size-5" />
         )}
+        <span>{locating ? 'Ubicando…' : 'Ubicarme'}</span>
       </button>
       <button
         id="btn-new-report"
