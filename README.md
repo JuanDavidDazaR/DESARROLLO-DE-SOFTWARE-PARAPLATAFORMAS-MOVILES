@@ -2,7 +2,6 @@
 
 Aplicación móvil para reportar incidentes dentro del campus (senderos bloqueados, zonas inundadas, luminarias dañadas, etc.) guardando ubicación, clima y datos del acelerómetro en Supabase.
 
-![Pantalla del mapa de KampusAlert](evidencias/WhatsApp%20Image%202026-11-28%20at%204.15.22%20PM.jpeg)
 
 ---
 
