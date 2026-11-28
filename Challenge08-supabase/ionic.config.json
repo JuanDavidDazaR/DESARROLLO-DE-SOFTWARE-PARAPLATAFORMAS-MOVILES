@@ -1,0 +1,7 @@
+{
+  "name": "Challenge08-supabase",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
